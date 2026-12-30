@@ -1,0 +1,3 @@
+1|1|2026-12-30|rizky|gagal ginjal
+2|0|2026-12-30|wiryo|batuk
+3|0|2026-12-30|fendi|flu
